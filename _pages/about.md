@@ -24,6 +24,8 @@ I am currently pursuing a PhD at the School of Computer Science, Sichuan Univers
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper accepted to ICLR 2027.
+- *2026.12*: &nbsp;🎉🎉 One paper accepted to AAAI 2027.
 - *2026.09*: &nbsp;🎉🎉 One paper accepted to TPAMI 2026.
 - *2025.09*: &nbsp;🎉🎉 One paper accepted to NeurIPS 2025 (Spotlight). 
 - *2024.09*: &nbsp;🎉🎉 One paper accepted to NeurIPS 2024. 
@@ -79,6 +81,8 @@ Advances in Neural Information Processing Systems (NeurIPS) 2024
 </div>
 </div>
 
+- CoCoKV: Consensus- and Completeness-Aware KV Cache Compression for LLM Inference, **ICLR 2027**
+- Learning Sample-Specific View Reliability for Multi-View Clustering under View Imbalance, **AAAI 2027**
 - Interactive Personalized Clustering: Navigating Beyond Rigid Criteria and Sample Ambiguity, **TPAMI 2026**
 - Conditional Representation Learning for Customized Tasks, **NeurIPS 2025 (Spotlight)**
 - Interactive Deep Clustering via Value Mining, **NeurIPS 2024**
